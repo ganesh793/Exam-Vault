@@ -1,0 +1,6 @@
+1. Explain stack push and pop operations algorithm.
+2. Explain AVL tree rotations.
+3. Explain graph traversal using BFS.
+4. Explain binary search tree insertion and deletion.
+5. Explain quick sort with example.
+6. Explain hashing and collision resolution techniques.

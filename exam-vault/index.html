@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Exam Vault</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div class="wrap">
+<h1>Exam Vault</h1>
+<p class="sub">Upload past semester papers, see which topics repeat, and find what you can safely skip.</p>
+<nav>
+<button class="on" data-tab="setup">Setup</button>
+<button data-tab="dash" disabled>Analysis</button>
+<button data-tab="chat" disabled>Ask the analyst</button>
+</nav>
+<div id="msg" class="msg" role="status"></div>
+
+<section id="v-setup">
+<div class="card"><h2>Subject</h2>
+<div class="grid">
+<div><label for="br">Branch</label><select id="br"></select></div>
+<div><label for="sem">Semester</label><select id="sem"></select></div>
+<div><label for="sub">Subject</label><input id="sub" list="subs" placeholder="e.g. Data Structures" autocomplete="off"><datalist id="subs"></datalist></div>
+</div></div>
+
+<div class="card"><h2>Syllabus</h2>
+<label for="sylf">Upload syllabus (PDF or text)</label>
+<input id="sylf" type="file" accept=".pdf,.txt,.md,.csv,text/plain,application/pdf">
+<label for="syl" style="margin-top:10px">Or paste it here</label>
+<textarea id="syl" placeholder="Unit 1: Introduction&#10;Arrays&#10;Linked List&#10;Unit 2: Trees&#10;Binary Search Tree, AVL Tree"></textarea>
+<p class="hint">Start each unit with “Unit 1”, “Module 2” or “Unit III”. Put one topic per line or separate topics with commas.</p></div>
+
+<div class="card"><h2>Previous question papers</h2>
+<div class="grid">
+<div><label for="plab">Paper label (include the year)</label><input id="plab" placeholder="e.g. Nov 2024"></div>
+<div><label for="pf">Upload papers (PDF or text)</label><input id="pf" type="file" multiple accept=".pdf,.txt,.md,.csv,text/plain,application/pdf"></div>
+</div>
+<label for="pt" style="margin-top:10px">Or paste one paper’s questions</label>
+<textarea id="pt" placeholder="1. Explain linked list operations.&#10;2. Write an algorithm for stack push and pop."></textarea>
+<div class="bar-row"><button class="b" id="addp">Add pasted paper</button></div>
+<ul class="pl" id="plist"></ul>
+<p class="hint">Scanned image PDFs have no text to read. Paste the text instead.</p></div>
+
+<div class="bar-row" style="margin-top:0">
+<button class="b p" id="go">Analyze papers</button>
+<button class="b" id="demo">Load demo data</button>
+<button class="b" id="reset">Clear everything</button>
+</div>
+</section>
+
+<section id="v-dash" class="hide"></section>
+
+<section id="v-chat" class="hide">
+<div class="card">
+<div class="chat" id="chat" aria-live="polite"></div>
+<div class="chips" id="sug" style="margin-bottom:10px"></div>
+<div class="cf"><input id="ci" placeholder="Ask about repeated questions, units or topics" aria-label="Your question"><button class="b p" id="cs">Send</button></div>
+</div>
+</section>
+</div>
+
+<script src="src/engine.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

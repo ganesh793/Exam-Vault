@@ -1,0 +1,8 @@
+{
+  "name": "exam-vault",
+  "version": "1.0.0",
+  "description": "Analyze past semester papers: find repeated questions, predict likely topics, and spot low priority topics.",
+  "scripts": { "test": "node --test", "start": "npx --yes serve ." },
+  "license": "MIT",
+  "keywords": ["data-science", "exam", "btech", "nlp", "analytics"]
+}

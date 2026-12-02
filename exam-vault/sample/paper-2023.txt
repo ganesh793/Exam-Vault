@@ -1,0 +1,6 @@
+1. Explain linked list operations with an example.
+2. Explain queue implementation and operations.
+3. Explain binary search tree insertion and deletion operations.
+4. Explain Dijkstra shortest path algorithm.
+5. Explain graph traversal using DFS.
+6. Explain quick sort algorithm with example.

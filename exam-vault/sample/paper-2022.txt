@@ -1,0 +1,6 @@
+1. Explain linked list operations with example.
+2. Write an algorithm for stack push and pop operations.
+3. Explain binary search tree insertion and deletion.
+4. Explain graph traversal using BFS.
+5. Explain quick sort algorithm with example.
+6. Explain hashing and collision resolution.

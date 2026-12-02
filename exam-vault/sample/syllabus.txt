@@ -1,0 +1,18 @@
+Unit 1: Introduction
+Arrays
+Linked List
+Stack
+Queue
+Unit 2: Trees
+Binary Tree
+Binary Search Tree
+AVL Tree
+Heap
+Unit 3: Graphs
+Graph Traversal
+Shortest Path
+Minimum Spanning Tree
+Unit 4: Sorting and Hashing
+Sorting Algorithms
+Hashing
+Searching
